@@ -22,3 +22,24 @@ go.work
 .idea/
 .vscode/
 *.swp
+
+# Local build binary
+concord
+
+# Local data and log directories
+data/
+*.log
+
+# Debug binaries
+__debug_bin
+debug
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Test coverage
+coverage.out
+profile.out
+
